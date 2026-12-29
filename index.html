@@ -192,12 +192,12 @@
   }
 
   /* Meet */
-  .meet{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+  .meet{display:grid;grid-template-columns:.82fr 1.18fr;gap:72px;align-items:center}
   .meet-photo{
-    border-radius:24px;overflow:hidden;background:#161616;
-    aspect-ratio:4/5;
+    border-radius:24px;overflow:hidden;background:#f3efe8;
+    aspect-ratio:3/4;
   }
-  .meet-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+  .meet-photo img{width:100%;height:100%;object-fit:contain;object-position:50% 50%}
   .meet h2{margin:14px 0 22px}
   .meet h2 em{font-style:italic;color:var(--gold-deep);font-weight:500}
   .meet p{margin-bottom:16px}
@@ -240,19 +240,28 @@
 
   /* Closings */
   .closings{background:var(--paper)}
-  .close-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .close-card{margin:0}
-  .close-card .ph{
-    aspect-ratio:4/3;overflow:hidden;border-radius:18px;background:#ddd;
+  .close-spot{
+    display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center;
   }
-  .close-card img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;transition:transform .7s var(--ease)}
-  .close-card:hover img{transform:scale(1.03)}
-  .close-card figcaption{margin-top:12px;font-size:.82rem;color:var(--ink-mute)}
-  .close-card figcaption strong{display:block;color:var(--ink);font-weight:550;font-size:.92rem;margin-bottom:2px}
-  @media(max-width:900px){.close-grid{grid-template-columns:1fr 1fr}}
+  .close-spot figure{margin:0}
+  .close-spot .ph{
+    aspect-ratio:4/3;overflow:hidden;border-radius:24px;background:#e7e1d6;
+  }
+  .close-spot img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+  .close-spot figcaption{margin-top:14px;font-size:.82rem;color:var(--ink-mute)}
+  .close-spot figcaption strong{display:block;color:var(--ink);font-weight:550;font-size:.95rem;margin-bottom:2px}
+  .close-notes{list-style:none;margin:8px 0 0;border-top:1px solid var(--line)}
+  .close-notes li{padding:18px 0;border-bottom:1px solid var(--line)}
+  .close-notes strong{display:block;color:var(--ink);font-weight:550;font-size:.95rem;margin-bottom:4px}
+  .close-notes span{display:block;font-size:.95rem;line-height:1.6;color:var(--ink-soft)}
+  .close-copy .cta-row{margin:28px 0 0}
+  @media(max-width:860px){
+    .close-spot{grid-template-columns:1fr;gap:28px}
+    .close-spot .ph{border-radius:20px}
+  }
   @media(max-width:520px){
-    .close-grid{grid-template-columns:1fr}
     .nav-ask{display:none}
+    .close-copy .cta-row .btn{flex:1 1 100%}
   }
 
   /* Audience tabs */
@@ -459,7 +468,7 @@
   <section id="about">
     <div class="wrap meet">
       <div class="meet-photo">
-        <img src="img/alex-portrait.jpg" alt="Studio portrait of Alex Guerrero" width="864" height="1152" />
+        <img src="img/alex-full-body.jpg" alt="Full-length editorial portrait of Alex Guerrero" width="864" height="1152" />
       </div>
       <div>
         <span class="kicker">Meet Alex</span>
@@ -520,25 +529,24 @@
       <div class="section-head">
         <span class="kicker">Just closed · Richmond, VA</span>
         <h2>Welcome home.</h2>
-        <p class="lede">Recent homeowners Alex has closed — purchases, first homes, and families starting the next chapter.</p>
+        <p class="lede">A recent closing with Alex, keys in hand.</p>
       </div>
-      <div class="close-grid">
-        <figure class="close-card">
+      <div class="close-spot">
+        <figure>
           <div class="ph"><img src="img/close-couple-sold.jpg" alt="Homeowners at closing with a Sold sign, Richmond VA" width="1008" height="682" /></div>
           <figcaption><strong>Homeowners</strong>Just closed in Richmond</figcaption>
         </figure>
-        <figure class="close-card">
-          <div class="ph"><img src="img/close-family-01.jpg" alt="Family at a Regal Title closing, Richmond VA" width="1000" height="750" /></div>
-          <figcaption><strong>Welcome home</strong>Closed at Regal Title</figcaption>
-        </figure>
-        <figure class="close-card">
-          <div class="ph"><img src="img/close-group-01.jpg" alt="Closing celebration with a ceremonial key, Richmond VA" width="1008" height="722" /></div>
-          <figcaption><strong>Welcome home</strong>Closed at Regal Title</figcaption>
-        </figure>
-        <figure class="close-card">
-          <div class="ph"><img src="img/close-family-02.jpg" alt="Family with a ceremonial key after closing, Richmond VA" width="1000" height="748" /></div>
-          <figcaption><strong>Welcome home</strong>Closed at Regal Title</figcaption>
-        </figure>
+        <div class="close-copy">
+          <ul class="close-notes">
+            <li><strong>Purchases and first homes</strong><span>Settlements for buyers and sellers starting the next chapter in Richmond.</span></li>
+            <li><strong>English or Spanish</strong><span>Documents reviewed line by line, with questions answered at the table.</span></li>
+            <li><strong>A person on the phone</strong><span>Call or text Alex at <a class="text-link" href="tel:8049377170">804-937-7170</a> before and after closing day.</span></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-ink" href="#ask">Ask a question</a>
+            <a class="btn btn-line" href="sms:8049377170">Text 804-937-7170</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
