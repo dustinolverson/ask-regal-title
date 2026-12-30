@@ -191,6 +191,35 @@
     .stat:nth-child(3){border-left:0}
   }
 
+
+  /* Ask Alex intro video */
+  .meet-video{padding:88px 0 24px}
+  .mv-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
+  .mv-copy h2{margin:14px 0 22px}
+  .mv-copy h2 em{font-style:italic;color:var(--gold-deep);font-weight:500;display:block}
+  .mv-copy .lede{margin-bottom:28px}
+  .mv-meta{margin-top:22px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-mute);font-weight:600}
+  .mv-card{
+    justify-self:center;width:min(100%, 340px);
+    padding:8px;border-radius:30px;background:var(--ink);
+    border:1px solid var(--gold);
+    box-shadow:0 0 0 6px var(--cream), 0 0 0 7px rgba(201,169,97,.55), 0 30px 60px -30px rgba(10,10,10,.45);
+  }
+  .mv-card video{
+    display:block;width:100%;height:auto;aspect-ratio:9/16;
+    border-radius:22px;background:var(--ink);object-fit:cover;
+  }
+  .mv-card video::cue{
+    background:rgba(10,10,10,.72);color:#F5F0E6;
+    font-family:var(--sans);font-size:.9em;
+  }
+  @media(max-width:860px){
+    .meet-video{padding:64px 0 8px}
+    .mv-grid{grid-template-columns:1fr;gap:36px}
+    .mv-copy{order:1}
+    .mv-card{order:2;width:min(100%, 320px)}
+  }
+
   /* Meet */
   .meet{display:grid;grid-template-columns:.82fr 1.18fr;gap:72px;align-items:center}
   .meet-photo{
@@ -465,13 +494,35 @@
     </div>
   </div>
 
+  <section class="meet-video" id="meet-alex-video" aria-labelledby="mvTitle">
+    <div class="wrap mv-grid">
+      <div class="mv-copy">
+        <span class="kicker">Ask Alex · A quick hello</span>
+        <h2 id="mvTitle">Former agent. <em>Now on your side of the title desk.</em></h2>
+        <p class="lede">Alex was a real estate agent first, so she knows what agents deal with at the title company. Hear, in her own words, why she came to Regal Title and how she looks after every file.</p>
+        <div class="cta-row">
+          <a class="btn btn-ink" href="tel:8049377170">Call 804-937-7170</a>
+          <a class="btn btn-line" href="sms:+18049377170">Text Alex</a>
+        </div>
+        <p class="mv-meta">Alex Guerrero · Sales &amp; Marketing · Regal Title</p>
+      </div>
+      <div class="mv-card">
+        <video controls playsinline muted preload="metadata" poster="video/alex-intro-poster.jpg" width="1080" height="1920" aria-label="Alex Guerrero introduces herself">
+          <source src="video/alex-intro.mp4" type="video/mp4" />
+          <track kind="captions" src="video/alex-intro.vtt" srclang="en" label="English" default />
+          Your browser does not support embedded video. <a href="video/alex-intro.mp4">Watch Alex's introduction</a>.
+        </video>
+      </div>
+    </div>
+  </section>
+
   <section id="about">
     <div class="wrap meet">
       <div class="meet-photo">
         <img src="img/alex-full-body.jpg" alt="Full-length editorial portrait of Alex Guerrero" width="864" height="1152" />
       </div>
       <div>
-        <span class="kicker">Meet Alex</span>
+        <span class="kicker">Ask Alex · A quick hello</span>
         <h2>The person at the closing table <em>who makes it feel easy.</em></h2>
         <p>Alex leads sales and marketing at Regal Title Escrow &amp; Settlement in Richmond. She is the single point of contact for every file — from the day a contract is ratified to the hour the deed is recorded.</p>
         <p>She runs title in English and Spanish, works late nights and weekends when a closing demands it, and will meet you where you are: the office, a kitchen table, a job site, or by video.</p>
