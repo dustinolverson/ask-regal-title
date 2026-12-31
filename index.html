@@ -423,6 +423,34 @@
     html{scroll-behavior:auto}
     *{transition:none !important}
   }
+  /* Google Business Profile */
+  .google-connect{
+    display:flex;align-items:center;justify-content:space-between;gap:32px;
+    margin-bottom:40px;padding:36px 40px;background:var(--ink);
+    border:1px solid var(--gold);
+    outline:1px solid var(--gold-deep);outline-offset:-7px;
+    scroll-margin-top:110px;
+  }
+  footer .google-connect h2{font-size:clamp(2rem,4vw,2.8rem);margin:8px 0 12px;color:var(--cream)}
+  footer .google-connect h2 em{font-style:italic;font-weight:400;color:var(--gold)}
+  footer .google-connect p{margin:0;color:#D8D2C4}
+  footer .google-connect .google-note{font-size:.78rem;margin-top:10px}
+  .google-actions{display:flex;flex-direction:column;gap:12px;flex-shrink:0;min-width:270px}
+  footer .google-actions a{
+    display:flex;align-items:center;justify-content:center;min-height:48px;
+    padding:12px 22px;border:1px solid var(--gold);border-radius:980px;
+    font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-align:center;
+  }
+  footer .google-actions .google-find{background:var(--gold);color:var(--ink)}
+  footer .google-actions .google-find:hover{background:#D8D2C4;color:var(--ink)}
+  footer .google-actions .google-review{background:transparent;color:var(--cream)}
+  footer .google-actions .google-review:hover{background:var(--cream);color:var(--ink)}
+  footer .google-actions a:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+  @media(max-width:760px){
+    .google-connect{flex-direction:column;align-items:stretch;gap:24px;padding:28px 22px;text-align:center}
+    .google-actions{min-width:0}
+  }
+
 </style>
 </head>
 <body>
@@ -843,6 +871,22 @@
 
 <footer>
   <div class="wrap">
+    <!-- Google Maps listing for Regal Title & Escrow LLC, 717 N Courthouse Rd, Richmond, VA 23236.
+         Direct review URL not confirmed: the review button opens the same listing.
+         TODO: replace the review URL with the official "Ask for reviews" link from Google Business Profile. -->
+    <div class="google-connect" id="google-regal" role="region" aria-labelledby="google-regal-title">
+      <div>
+        <span class="kicker">Regal Title · Greater Richmond</span>
+        <h2 id="google-regal-title">See you around. <em>Find us online.</em></h2>
+        <p>Regal Title &amp; Escrow LLC<br />717 N Courthouse Rd, Richmond, VA 23236</p>
+        <p class="google-note">Worked with us? Share an honest review of your experience.<br />Open the listing on Google Maps and choose Reviews to write one.</p>
+      </div>
+      <div class="google-actions">
+        <a class="google-find" href="https://www.google.com/maps?cid=1161311074909581263&amp;utm_source=ask-alex&amp;utm_medium=website&amp;utm_campaign=google-profile&amp;utm_content=find-on-google" target="_blank" rel="noopener noreferrer">Find Regal Title on Google</a>
+        <a class="google-review" href="https://www.google.com/maps?cid=1161311074909581263&amp;utm_source=ask-alex&amp;utm_medium=website&amp;utm_campaign=google-profile&amp;utm_content=leave-review" target="_blank" rel="noopener noreferrer">Leave us a Google review</a>
+      </div>
+    </div>
+
     <div class="foot-grid">
       <div>
         <a class="brand" href="#top" style="margin-bottom:16px">
